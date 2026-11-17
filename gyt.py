@@ -1,16 +1,16 @@
-# jupiter
+jupiter
 
-# %% [markdown]
-# # Example Jupyter Python File
-# This file can be run in:
-# - VS Code (with Python/Jupyter extension)
-# - Jupyter Lab
-# - Jupyter Notebook (after conversion)
-#
-# Each `# %%` creates a new cell.
+%% [markdown]
+# Example Jupyter Python File
+This file can be run in:
+- VS Code (with Python/Jupyter extension)
+- Jupyter Lab
+- Jupyter Notebook (after conversion)
 
-# %%
-# Import libraries
+Each `# %%` creates a new cell.
+
+%%
+Import libraries
 import numpy as np
 import matplotlib.pyplot as plt
 
